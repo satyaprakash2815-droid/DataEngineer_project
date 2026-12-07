@@ -18,13 +18,13 @@ Expose data for business intelligence and monitoring.
                                                                         -> [Grafana / PowerBI]
 # 3. Technology Stack
 
-# Ingestion: Apache Kafka (Confluent Cloud)
-# Processing: Apache Spark (Structured Streaming) or Apache Flink
-# Storage: AWS S3 (Data Lake) & Delta Lake
-# Orchestration: Apache Airflow
-# Warehouse: Snowflake
-# Visualization: Grafana (Operational) and Tableau (Business)
-# Infrastructure: Terraform & Docker
+Ingestion: Apache Kafka (Confluent Cloud)
+Processing: Apache Spark (Structured Streaming) or Apache Flink
+Storage: AWS S3 (Data Lake) & Delta Lake
+Orchestration: Apache Airflow
+Warehouse: Snowflake
+Visualization: Grafana (Operational) and Tableau (Business)
+Infrastructure: Terraform & Docker
 
 # 4. Data Logic & Transformation
 
