@@ -1,7 +1,7 @@
 # DataEngineer_project
 
 Portfolio Project: Real-Time E-Commerce Analytics Pipeline
-1. Project Overview
+# 1. Project Overview
 This project demonstrates a robust, scalable data engineering pipeline designed to handle high-velocity event data from an e-commerce platform. It showcases the ability to ingest real-time streams, process data for analytical use, and store it in a structured data lake/warehouse environment.
 
 # **Key Objectives:**
@@ -10,7 +10,7 @@ Ingest real-time clickstream events.
 Perform stateful transformations and user sessionization.
 Implement a Medallion Architecture (Bronze, Silver, Gold layers).
 Expose data for business intelligence and monitoring.
-2. Architecture Diagram
+# 2. Architecture Diagram
 [Mobile/Web App] -> [Kafka / Kinesis] -> [Apache Flink / Spark Streaming] -> [S3 / Data Lake]
                                                                         |
                                                                         -> [Snowflake / BigQuery]
